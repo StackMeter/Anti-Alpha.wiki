@@ -1,1 +1,28 @@
-Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters.
+Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters (in order of importance).
+
+# Built in functions
+
+### Things that can do math
+
+#### `+` 
+When used on a number: adds it to itself if it is the only argument provided, else adds its two arguments together.
+
+When used as `++`: increments everything applicable by one.
+
+When used on a string: concatenates the left string with the right string (if either of these parameters is empty, defaults to the empty string.
+
+When used on a list, set, or tuple: appends the value(s) to the list/set/tuple (will be casted to the correct type by the interpreter.
+
+#### `-`
+
+When used on a number: subtracts it from itself if there is one number (useful to zero a variable in two bytes, else subtract right from left)
+
+When used as `--`: works similar to `++`.
+
+When used on a list, set, tuple or string: removes all instances of the right from the left - defaults to whitespace on a string.
+
+#### `*`
+
+When used on a string must be followed by a number: repeats the string *number* of times (must use a number, reverses the string if negative)
+
+When used on a number, list, set or tuple - multiplies every element by the right number.
