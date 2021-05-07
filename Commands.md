@@ -1,0 +1,1 @@
+Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters.
