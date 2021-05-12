@@ -1,7 +1,8 @@
 Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters (in order of importance).
 
 # Built in functions
-
+## Super important things:
+###
 ### Things that can do math
 
 #### `+` 
@@ -23,6 +24,6 @@ When used on a list, set, tuple or string: removes all instances of the right fr
 
 #### `*`
 
-When used on a string must be followed by a number: repeats the string *number* of times (must use a number, reverses the string if negative)
-
 When used on a number, list, set or tuple - multiplies every element by the right number.
+
+When used in a conditional: AND. for example
