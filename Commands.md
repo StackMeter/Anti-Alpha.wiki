@@ -2,7 +2,12 @@ Since I don't want to bring Unicode characters in before even deciding on the AS
 
 # Built in functions
 ## Super important things:
-###
+### Things you will need everywhere
+
+#### `"`
+
+Defines a string literal. This is one of the two places that ! is allowed (check the readme for the definition of !).
+
 ### Things that can do math
 
 #### `+` 
@@ -26,4 +31,4 @@ When used on a list, set, tuple or string: removes all instances of the right fr
 
 When used on a number, list, set or tuple - multiplies every element by the right number.
 
-When used in a conditional: AND. for example
+When used in a conditional: AND. for example `&(...*...)`
