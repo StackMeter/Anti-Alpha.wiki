@@ -8,6 +8,16 @@ Since I don't want to bring Unicode characters in before even deciding on the AS
 
 Defines a string literal. This is one of the two places that ! is allowed (check the readme for the definition of !).
 
+#### `#`
+
+Ends any line of code, and anything after is treated as a comment. This is the other place that characters in ! can appear, and the ONLY other place that ! characters can appear. If you want them elsewhere, well, tough: go use another language.
+
+#### `(` and `)`
+
+Defines a tuple, except in the following cases:
+
+In a conditional:
+
 ### Things that can do math
 
 #### `+` 
