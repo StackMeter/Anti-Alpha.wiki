@@ -17,7 +17,7 @@ Ends any line of code, and anything after is treated as a comment. This is the o
 
 Each of these pairs of brackets do a whole lotta things. To list them all:
 
-Defines things: `?(....)` for a if loop, `$(....)` for a function, ?[...] for a while loop and ?<...> for a case statement.
+Defines things: `?(....)` for a if loop, `$(....)` for a function, `?[...]` for a while loop and `?<...>` for a case statement.
 
 ## Things that can do math (subsection 2)
 
