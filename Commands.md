@@ -19,6 +19,10 @@ Each of these pairs of brackets do a whole lotta things. To list them all:
 
 Defines things: `?(....)` for a if loop, `$(....)` for a function, `?[...]` for a while loop and `?<...>` for a case statement.
 
+Defines tuples: `(...)`; lists: `[...]`; and dictionariess: `<...>`
+
+Seperates statements in math: `(...)*(...)+(...)
+
 ## Things that can do math (subsection 2)
 
 #### `+` 
