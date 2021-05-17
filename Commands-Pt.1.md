@@ -1,9 +1,6 @@
 Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters (in order of importance).
 
-# Built in functions
 ## Super important things (subsection 1)
-
-### Things you will need everywhere
 
 #### `"`
 
@@ -13,19 +10,37 @@ Defines a string literal. This is one of the two places that ! is allowed (check
 
 Ends any line of code, and anything after is treated as a comment. This is the other place that characters in ! can appear, and the ONLY other place that ! characters can appear. If you want them elsewhere, well, tough: go use another language.
 
-#### `(` and `)` (ft. `[`, `]`, `<` and `>`)
+#### `(` and `)` (ft. `[`, `]`, `{` and `}`)
 
 Each of these pairs of brackets do a whole lotta things. To list them all:
 
-Defines things: `?(....)` for a if loop, `$(....)` for a function, `?[...]` for a while loop and `?<...>` for a case statement.
+Defines things: `?(....)` for a if loop, `$(....)` for a function, `?[...]` for a while loop and `?{...}` for a case statement.
 
-Defines tuples: `(...)`; lists: `[...]`; and dictionariess: `<...>`
+Defines tuples: `(...)`; lists: `[...]`; and sets: `{...}`
 
-Seperates statements in math: `(...)*(...)+(...)
+Seperates statements in math: `(...)*(...)+(...)`
+
+and many other syntax features.
+
+#### `:` and `;`
+
+Used in all conditional loops: seperates statements, and/or ends lines of code.
+
+#### `,` and `.`
+
+`,` prompts input from STDIN - you can place a string directly after this, and then `:`, to print a certain message, and `.` prints a variable/message after it to STDOUT.
+
+#### `@`
+
+Marks a variable - trust me, this is important.
+
+#### `=`
+
+For the last entry, we have the assignment/equal to operator - it will be useful pretty much everywhere; for example ?(...==...), ?[...!=...], etc. By the way, ... is a valid variable name.
 
 ## Things that can do math (subsection 2)
 
-#### `+` 
+#### `+`: Addition 
 When used on a number: adds it to itself if it is the only argument provided, else adds its two arguments together.
 
 When used on a string: concatenates the left string with the right string (if either of these parameters is empty, defaults to the empty string.
@@ -33,14 +48,19 @@ When used on a string: concatenates the left string with the right string (if ei
 When used on a list, set, or tuple: appends the value(s) to the list/set/tuple (will be casted to the correct type by the interpreter.
 
 When used in a conditional: OR - ?(...+...)
-#### `-`
+#### `-`: Subtraction
 
-When used on a number: subtracts it from itself if there is one number (useful to zero a variable in two bytes, else subtract right from left)
+When used on a number: subtracts it from itself if there is one number (useful to zero a variable in one byte, else subtract right from left)
 
 When used on a list, set, tuple or string: removes all instances of the right from the left - defaults to whitespace on a string.
 
-#### `*`
+#### `*`: Multiplication
 
 When used on a number, list, set or tuple - multiplies every element by the right number.
 
 When used in a conditional: AND - for example `?(...*...)`
+
+#### `^`: Exponentiation
+
+When used on a number, list, set, or tuple - expo
+
