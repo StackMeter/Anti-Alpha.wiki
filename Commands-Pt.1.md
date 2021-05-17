@@ -1,5 +1,5 @@
 Since I don't want to bring Unicode characters in before even deciding on the ASCII characters, the first commands here will be ASCII characters (in order of importance).
-
+(NB: list/set/tuple will be called ? from now on.)
 ## Super important things (subsection 1)
 
 #### `"`
@@ -30,10 +30,6 @@ Used in all conditional loops: seperates statements, and/or ends lines of code.
 
 `,` prompts input from STDIN - you can place a string directly after this, and then `:`, to print a certain message, and `.` prints a variable/message after it to STDOUT.
 
-#### `@`
-
-Marks a variable - trust me, this is important.
-
 #### `=`
 
 For the last entry, we have the assignment/equal to operator - it will be useful pretty much everywhere; for example ?(...==...), ?[...!=...], etc. By the way, ... is a valid variable name.
@@ -45,22 +41,29 @@ When used on a number: adds it to itself if it is the only argument provided, el
 
 When used on a string: concatenates the left string with the right string (if either of these parameters is empty, defaults to the empty string.
 
-When used on a list, set, or tuple: appends the value(s) to the list/set/tuple (will be casted to the correct type by the interpreter.
+When used on ?: appends the value(s) to the list/set/tuple (will be casted to the correct type by the interpreter.
 
 When used in a conditional: OR - ?(...+...)
 #### `-`: Subtraction
 
 When used on a number: subtracts it from itself if there is one number (useful to zero a variable in one byte, else subtract right from left)
 
-When used on a list, set, tuple or string: removes all instances of the right from the left - defaults to whitespace on a string.
+When used on ? or a string: removes all instances of the right from the left - defaults to whitespace on a string.
 
 #### `*`: Multiplication
 
-When used on a number, list, set or tuple - multiplies every element by the right number.
+When used on a number or ? - multiplies every element by the right number.
 
 When used in a conditional: AND - for example `?(...*...)`
 
 #### `^`: Exponentiation
 
-When used on a number, list, set, or tuple - expo
+Exponentiates a number or all elements of a ? member with the number on the right.
+
+#### `%`: Modulus
+
+Modulos a number or ? with the right number.
+
+
+## Control flow and variables (subsection 3)
 
