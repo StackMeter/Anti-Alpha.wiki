@@ -26,9 +26,9 @@ and many other syntax features.
 
 Used in all conditional loops: seperates statements, and/or ends lines of code.
 
-#### `,` and `.`
+#### `<` and `>`
 
-`,` prompts input from STDIN - you can place a string directly after this, and then `:`, to print a certain message, and `.` prints a variable/message after it to STDOUT.
+`<` prompts input from STDIN - you can place a string directly after this, and then `:`, to print a certain message, and `>` prints a variable/message after it to STDOUT.
 
 #### `=`
 
@@ -64,6 +64,26 @@ Exponentiates a number or all elements of a ? member with the number on the righ
 
 Modulos a number or ? with the right number.
 
+More of these will be introduced in the math library (when it comes out).
 
-## Control flow and variables (subsection 3)
+## Control flow and variables (subsection 3, and the final one before I actually make the interpreter)
 
+#### `?`
+
+Defines a conditional loop (as stated in the bracket section) - must be followed by a conditional statement. 
+
+#### `@`
+
+Defines a variable with the name placed after it: eg, `@$%! = 13;$%!,` to print 169. Just about any two+-character name is valid, except for a rare subset of 3-char names (aka library functions).
+
+#### `$`
+
+Defines a function, with a name placed inbetween the `$` and the `(`. Arguments to be passed to the function can be added with the `:` and then the variable. 
+
+#### `<` and `>`
+
+Marks a loop which runs forever.
+
+There are no goto statements, but those will be in the next update (probably).
+
+This is the end of the basic commands - keep an eye out for the Pt.2 and some advanced commands.
