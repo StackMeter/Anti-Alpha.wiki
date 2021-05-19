@@ -24,7 +24,7 @@ and many other syntax features.
 
 #### `:` and `;`
 
-Used in all conditional loops: seperates statements, and/or ends lines of code.
+Used in all conditional loops: seperates statements, and/or ends lines of code - as well as this, `:` indexes into lists.
 
 #### `<` and `>`
 
@@ -44,6 +44,7 @@ When used on a string: concatenates the left string with the right string (if ei
 When used on ?: appends the value(s) to the list/set/tuple (will be casted to the correct type by the interpreter.
 
 When used in a conditional: OR - ?(...+...)
+
 #### `-`: Subtraction
 
 When used on a number: subtracts it from itself if there is one number (useful to zero a variable in one byte, else subtract right from left)
@@ -58,11 +59,23 @@ When used in a conditional: AND - for example `?(...*...)`
 
 #### `^`: Exponentiation
 
-Exponentiates a number or all elements of a ? member with the number on the right.
+Exponentiates a number or all elements of a ? member with the number on the right. Also, in a conditional: XOR: ?(...^...)
 
 #### `%`: Modulus
 
 Modulos a number or ? with the right number.
+
+#### `/`: Divison
+
+Divides a number or ? by the right number. 
+
+#### `¬`: Negation
+
+Negates a number or ?. Unlike most of the operators, this is strictly unary. Also, in a conditional, NOT: ?(¬...)
+
+#### `|`: Integer divison
+
+Returns floor(left/right): if there is more than one number, does this for all elements in the list. Also, as I said before, this will split a string on another string, or a list on a list. However, it keeps the original numbers if it was a number on the right, and then floors them.
 
 More of these will be introduced in the math library (when it comes out).
 
@@ -78,12 +91,8 @@ Defines a variable with the name placed after it: eg, `@$%! = 13;$%!,` to print 
 
 #### `$`
 
-Defines a function, with a name placed inbetween the `$` and the `(`. Arguments to be passed to the function can be added with the `:` and then the variable. 
+Defines a function, with a name placed in-between the `$` and the `(`. Arguments to be passed to the function can be added with the `:` and then the variable. 
 
-#### `<` and `>`
+There are no go-to statements, but those will be in the next update (probably).
 
-Marks a loop which runs forever.
-
-There are no goto statements, but those will be in the next update (probably).
-
-This is the end of the basic commands - keep an eye out for the Pt.2 and some advanced commands.
+This is the end of the basic commands - keep an eye out for the Pt.2 and some advanced commands. Many of the ASCII characters not featured here (`_`, `~`, `¦`, `,`, `.`, ... wait there's only 5?) will be present in newer updates.
