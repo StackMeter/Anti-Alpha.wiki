@@ -10,6 +10,11 @@ Defines a string literal. This is one of the two places that ! is allowed (check
 
 Ends any line of code, and anything after is treated as a comment. This is the other place that characters in ! can appear, and the ONLY other place that ! characters can appear. If you want them elsewhere, well, tough: go use another language.
 
+#### `0` to `9`
+
+Defines a literal number. That's it.
+
+
 #### `(` and `)` (ft. `[`, `]`, `{` and `}`)
 
 Each of these pairs of brackets do a whole lotta things. To list them all:
